@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+</head>
+<body>
+
+<h1>Welcome Page</h1>
+
+<p th:if="${message}" th:text="${message}" style="color:green;"></p>
+
+<p th:if="${firstname}">First Name: <span th:text="${firstname}"></span></p>
+<p th:if="${lastname}">Last Name: <span th:text="${lastname}"></span></p>
+
+<a th:href="@{/}">Back to Home</a>
+
+</body>
+</html>
